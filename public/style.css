@@ -1,0 +1,1155 @@
+/* ===== 1. Main Colors & Common Styling ===== */
+:root {
+    --forest-green: #173f35;
+    --dark-green: #10271d;
+    --beige: #ede6d8;
+    --ivory: #faf8f3;
+    --gold: #b49a70;
+    --text-dark: #252b28;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--text-dark);
+    font-family: "Manrope", sans-serif;
+}
+h1, h2, h3 {
+    font-family: "Playfair Display", serif;
+}
+
+/* ===== 2. Shared Navbar ===== */
+.navbar {
+    background: var(--ivory);
+    padding: 18px 0;
+    border-bottom: 1px solid #e8e0d2;
+}
+.navbar-brand {
+    color: var(--forest-green);
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    font-weight: 700;
+    text-decoration: none;
+
+}
+.navbar-brand:hover {
+    color: var(--gold);
+}
+.navbar-brand img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: var(--beige);
+    padding: 3px;
+    margin-right: 5px;
+}
+.navbar .nav-link {
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: 700;
+    padding: 10px 18px;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--gold);
+}
+.navbar-toggler {
+    border-color: var(--forest-green);
+}
+
+/* ===== 3. Common Section Headings ===== */
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+.section-label {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+.section-heading h2,
+.about-section h2 {
+    color: var(--forest-green);
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.section-heading p {
+    color: #6b716d;
+    line-height: 1.8;
+}
+
+/* ===== 4. Common Buttons ===== */
+.explore-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: var(--gold);
+    color: var(--dark-green);
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: 0.2s;
+}
+.explore-btn:hover {
+    background: var(--ivory);
+    color: var(--dark-green);
+}
+.secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 23px;
+    border: 1px solid rgba(250, 248, 243, 0.7);
+    border-radius: 8px;
+    color: var(--ivory);
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.2s;
+}
+.secondary-btn:hover {
+    background: var(--ivory);
+    color: var(--dark-green);
+}
+.text-link {
+    display: inline-block;
+    color: var(--forest-green);
+    text-decoration: none;
+    font-weight: 800;
+    margin-top: 12px;
+}
+.text-link:hover {
+    color: var(--gold);
+}
+.back-link {
+    color: var(--forest-green);
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+.back-link:hover {
+    color: var(--gold);
+}
+
+/* ===== 5. Home Page - Hero Section ===== */
+.hero-section {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    background-color: var(--dark-green);
+    background-image: linear-gradient(
+        90deg,
+        rgba(16, 39, 29, 0.94),
+        rgba(16, 39, 29, 0.55)
+    ), url("images/hero-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: var(--ivory);
+}
+.hero-content {
+    max-width: 600px;
+    padding: 90px 0;
+    position: relative;
+    z-index: 1;
+}
+.hero-label {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+.hero-content h1 {
+    color: var(--ivory);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 700;
+    line-height: 1.12;
+}
+.hero-content p {
+    max-width: 490px;
+    color: rgba(250, 248, 243, 0.88);
+    line-height: 1.8;
+}
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* ===== 6. Home Page - About Section ===== */
+.about-section {
+    padding: 90px 0;
+    background: var(--ivory);
+}
+.about-image {
+    width: 100%;
+    height: 390px;
+    background: var(--beige);
+    border-radius: 16px;
+    overflow: hidden;
+}
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.about-section .row + .row img {
+    display: block;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    background: var(--beige);
+    border: 1px solid #e4dac8;
+    border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(16, 39, 29, 0.10);
+    transition: transform 0.4s ease;
+}
+.about-section .row + .row img:hover {
+    transform: scale(1.02);
+}
+.about-section h2 {
+    font-size: clamp(32px, 4vw, 44px);
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+.about-section p {
+    color: #626a65;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+/* ===== 7. Home Page - Categories Section ===== */
+.categories-section {
+    padding: 90px 0;
+    background: var(--ivory);
+}
+.categories-section .section-heading > img {
+    display: block;
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    padding: 7px;
+    margin: 0 auto 15px;
+    background: var(--beige);
+    border: 1px solid #e4dac8;
+    border-radius: 12px;
+}
+.category-card {
+    min-height: 210px;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    text-align: center;
+    text-decoration: none;
+    background: var(--forest-green);
+    transition: 0.25s;
+}
+.category-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.35s;
+}
+.category-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(16, 39, 29, 0.35),
+        rgba(16, 39, 29, 0.85)
+    );
+    z-index: 1;
+    transition: 0.25s;
+}
+.category-card h3,
+.category-card span {
+    position: relative;
+    z-index: 2;
+}
+.category-card h3 {
+    color: var(--ivory);
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.category-card span {
+    color: var(--ivory);
+    font-size: 12px;
+    font-weight: 600;
+}
+.category-card:hover {
+    transform: translateY(-5px);
+}
+.category-card:hover img {
+    transform: scale(1.08);
+}
+.category-card:hover::before {
+    background: linear-gradient(
+        rgba(16, 39, 29, 0.50),
+        rgba(16, 39, 29, 0.92)
+    );
+}
+
+/* ===== 8. Home Page - Featured Books ===== */
+.featured-section {
+    padding: 90px 0;
+    background: #f0ede5;
+}
+.featured-section h2 {
+    color: var(--forest-green);
+}
+/* ===== Home Page - Reading Section ===== */
+.reading-section {
+    background: var(--ivory);
+}
+.reading-section .card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e8e3d9 !important;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(16, 39, 29, 0.07) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.reading-section .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 26px rgba(16, 39, 29, 0.12) !important;
+}
+.reading-section .card-img-top {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    background: var(--beige);
+    border-bottom: 1px solid #e4dac8;
+}
+.reading-section .card-body {
+    padding: 22px;
+    background: #ffffff;
+}
+.reading-section .card-body h3 {
+    color: var(--forest-green);
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+.reading-section .card-body p {
+    color: #626a65;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* ===== 9. Shared Book Cards - Home & Books ===== */
+.book-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e8e3d9;
+    border-radius: 12px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.book-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(16, 39, 29, 0.12);
+}
+.book-card > img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    padding: 18px;
+    object-fit: contain;
+    background: #f5f2eb;
+    border-bottom: 1px solid #eee9df;
+}
+.book-card .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+}
+.book-card h3 {
+    min-height: 48px;
+    color: var(--dark-green);
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 9px;
+}
+.book-card .author-name {
+    min-height: 22px;
+    color: #777e77;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+.book-card .book-price {
+    color: var(--forest-green);
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+.book-card .btn {
+    width: 100%;
+    margin-top: auto;
+    padding: 11px 12px;
+    background: var(--forest-green);
+    border: 1px solid var(--forest-green);
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+.book-card .btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark-green);
+}
+
+/* ===== 10. Books Page - Catalog ===== */
+.catalog-header {
+    background: var(--ivory);
+    padding: 75px 0 65px;
+    text-align: center;
+}
+.catalog-header h1 {
+    color: var(--dark-green);
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+.catalog-header p {
+    color: #6b716d;
+    font-size: 16px;
+    margin: 0;
+}
+.catalog-section {
+    background: #fff;
+    min-height: 400px;
+    padding: 55px 0 75px;
+}
+.catalog-filters {
+    margin-bottom: 35px;
+}
+.catalog-filters .form-control,
+.catalog-filters .form-select {
+    border: 1px solid #deded7;
+    border-radius: 6px;
+    color: var(--text-dark);
+    font-family: "Manrope", sans-serif;
+    min-height: 48px;
+    padding: 10px 14px;
+}
+.catalog-filters .form-control:focus,
+.catalog-filters .form-select:focus {
+    border-color: var(--forest-green);
+    box-shadow: 0 0 0 3px rgba(23, 63, 53, 0.10);
+}
+.catalog-filters .form-control::placeholder {
+    color: #929792;
+}
+
+/* ===== 11. Book Details Page ===== */
+.details-section {
+    background: var(--ivory);
+    min-height: 500px;
+    padding: 55px 0 75px;
+}
+.details-section .back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+}
+.details-cover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border: 1px solid #e9e6df;
+    border-radius: 14px;
+    min-height: 440px;
+    padding: 35px;
+    box-shadow: 0 6px 22px rgba(16, 39, 29, 0.06);
+}
+.details-cover img {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    max-height: 370px;
+    object-fit: contain;
+    border-radius: 5px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.details-info {
+    padding: 25px 30px;
+}
+.category-badge {
+    display: inline-block;
+    background: var(--beige);
+    color: var(--forest-green);
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 16px;
+}
+.details-info h1 {
+    color: var(--dark-green);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 20px 0 12px;
+}
+.details-info .author-name {
+    color: #747a75;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+.details-info hr {
+    border-color: #d8d2c6;
+    margin: 22px 0;
+}
+.details-info .book-price {
+    color: var(--forest-green);
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+.details-info #detailDescription {
+    color: #626963;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+.details-info .explore-btn {
+    background: var(--forest-green);
+    color: #ffffff;
+    border: 1px solid var(--forest-green);
+    border-radius: 7px;
+    padding: 13px 30px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+.details-info .explore-btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark-green);
+}
+
+/* ===== 12. Cart Page ===== */
+.cart-section {
+    background: var(--ivory);
+    min-height: 450px;
+    padding: 55px 0 75px;
+}
+.cart-items-box,
+.order-summary {
+    background: #ffffff;
+    border: 1px solid #e9e6df;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 5px 20px rgba(16, 39, 29, 0.06);
+}
+.cart-items-box h2,
+.order-summary h2 {
+    color: var(--dark-green);
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 20px 0;
+    border-bottom: 1px solid #e9e6df;
+}
+.cart-item:first-child {
+    padding-top: 0;
+}
+.cart-item img {
+    width: 110px;
+    height: 150px;
+    object-fit: contain;
+    flex-shrink: 0;
+    background: #f5f2eb;
+    border-radius: 8px;
+    padding: 8px;
+}
+.cart-item-info {
+    flex: 1;
+    min-width: 0;
+}
+.cart-item-info h3 {
+    color: var(--dark-green);
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.cart-item-info p {
+    color: var(--forest-green);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Cart - Quantity Controls */
+.quantity-control {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #d8d2c6;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.quantity-control button {
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: var(--beige);
+    color: var(--dark-green);
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.quantity-control button:hover {
+    background: var(--forest-green);
+    color: #ffffff;
+}
+.quantity-control span {
+    min-width: 38px;
+    text-align: center;
+    color: var(--dark-green);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* Cart - Remove Button */
+.remove-btn {
+    background: transparent;
+    border: 1px solid #c98b82;
+    border-radius: 6px;
+    color: #a34438;
+    padding: 8px 15px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.remove-btn:hover {
+    background: #a34438;
+    border-color: #a34438;
+    color: #ffffff;
+}
+.cart-items-box .back-link {
+    margin-top: 20px;
+}
+
+/* Cart - Order Summary */
+.order-summary {
+    position: sticky;
+    top: 25px;
+}
+.order-summary hr {
+    border-color: #e9e6df;
+    margin: 20px 0;
+}
+.summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #626963;
+    font-size: 15px;
+    margin: 16px 0;
+}
+.total-row {
+    color: var(--dark-green);
+    font-size: 19px;
+    font-weight: 800;
+}
+.order-summary .explore-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    text-align: center;
+}
+#cartItems:empty::before {
+    content: "Your cart is currently empty.";
+    display: block;
+    color: #858b85;
+    font-size: 15px;
+    padding: 25px 0;
+}
+
+/* ===== 13. Checkout Page ===== */
+.checkout-section {
+    background: var(--ivory);
+    min-height: 500px;
+    padding: 45px 0 75px;
+}
+.checkout-section > .container > .back-link {
+    margin-bottom: 25px;
+}
+.checkout-form-box,
+.checkout-section .order-summary {
+    background: #fff;
+    border: 1px solid #e9e6df;
+    border-radius: 8px;
+    padding: 28px;
+}
+.checkout-form-box h2,
+.checkout-section .order-summary h2 {
+    color: var(--dark-green);
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.checkout-form-box .form-label {
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: 700;
+}
+.checkout-form-box .form-control {
+    border: 1px solid #deded7;
+    border-radius: 6px;
+    min-height: 46px;
+    padding: 10px 14px;
+}
+.checkout-form-box textarea.form-control {
+    min-height: 100px;
+}
+.checkout-form-box .form-control:focus {
+    border-color: var(--forest-green);
+    box-shadow: 0 0 0 3px rgba(23, 63, 53, 0.10);
+}
+.payment-heading {
+    color: var(--dark-green);
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 30px 0 15px;
+}
+.payment-method {
+    background: var(--ivory);
+    border: 1px solid #e9e6df;
+    border-radius: 6px;
+    color: var(--forest-green);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding: 15px;
+}
+.checkout-form-box .explore-btn {
+    border: none;
+}
+.checkout-section .order-summary hr {
+    border-color: #e9e6df;
+    margin: 20px 0;
+}
+
+/* ===== 14. Admin Page ===== */
+.admin-header {
+    background: var(--ivory);
+    padding: 65px 0;
+    text-align: center;
+}
+.admin-header h1 {
+    color: var(--dark-green);
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+.admin-header p:last-child {
+    color: #6b716d;
+    font-size: 15px;
+    margin: 0;
+}
+.admin-section {
+    background: #fff;
+    min-height: 500px;
+    padding: 55px 0 75px;
+}
+.admin-form-box,
+.admin-table-box {
+    background: #fff;
+    border: 1px solid #e9e6df;
+    border-radius: 8px;
+    padding: 28px;
+    margin-bottom: 30px;
+}
+.admin-form-box h2,
+.admin-table-heading h2 {
+    color: var(--dark-green);
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.admin-form-box .form-label {
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: 700;
+}
+.admin-form-box .form-control,
+.admin-form-box .form-select {
+    border: 1px solid #deded7;
+    border-radius: 6px;
+    min-height: 46px;
+    padding: 10px 14px;
+}
+.admin-form-box textarea.form-control {
+    min-height: 110px;
+}
+.admin-form-box .form-control:focus,
+.admin-form-box .form-select:focus {
+    border-color: var(--forest-green);
+    box-shadow: 0 0 0 3px rgba(23, 63, 53, 0.10);
+}
+.admin-form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+.admin-form-actions .explore-btn {
+    border: none;
+}
+.admin-cancel-btn {
+    background: var(--beige);
+    border: none;
+    border-radius: 5px;
+    color: var(--dark-green);
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 22px;
+}
+.admin-message {
+    color: var(--forest-green);
+    font-size: 14px;
+    margin: 15px 0 0;
+}
+
+/* Admin - Books Table */
+.admin-table-heading p {
+    color: #747a75;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+.admin-table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+.admin-table thead th {
+    background: var(--ivory);
+    color: var(--dark-green);
+    font-size: 13px;
+    font-weight: 800;
+    padding: 15px;
+    white-space: nowrap;
+}
+.admin-table tbody td {
+    color: var(--text-dark);
+    font-size: 14px;
+    padding: 15px;
+}
+.admin-table .btn {
+    font-size: 12px;
+    margin: 3px;
+}
+.admin-edit-btn {
+    background: var(--forest-green);
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    padding: 7px 12px;
+}
+.admin-delete-btn {
+    background: #a83d36;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    padding: 7px 12px;
+}
+
+/* ===== 15. Shared Footer ===== */
+.site-footer {
+    padding: 65px 0 20px;
+    background: var(--dark-green);
+    color: var(--ivory);
+    text-align: left;
+}
+.footer-brand {
+    display: inline-block;
+    color: var(--ivory);
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-bottom: 18px;
+}
+.footer-brand img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 7px;
+    background: var(--beige);
+    padding: 3px;
+}
+.site-footer p {
+    color: #c4cec7;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 390px;
+}
+.site-footer h3 {
+    color: var(--ivory);
+    font-family: "Manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+.site-footer .col-lg-3 a,
+.site-footer .col-lg-4 a {
+    display: block;
+    color: #c4cec7;
+    font-size: 14px;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+.site-footer a:hover {
+    color: var(--gold);
+}
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+}
+.footer-bottom p {
+    max-width: none;
+    margin: 0;
+    font-size: 13px;
+}
+.admin-link {
+    color: var(--beige);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.admin-link:hover {
+    color: var(--gold);
+}
+
+/* ===== 16. Responsive Design - Tablet ===== */
+@media (max-width: 991px) {
+    .hero-section {
+        min-height: 480px;
+    }
+    .about-section,
+    .categories-section,
+    .featured-section {
+        padding: 65px 0;
+    }
+    .order-summary {
+        position: static;
+    }
+}
+
+/* ===== 17. Responsive Design - Mobile ===== */
+@media (max-width: 767px) {
+    .hero-section {
+        min-height: 440px;
+    }
+    .hero-content {
+        padding: 65px 0;
+    }
+    .hero-content h1 {
+        font-size: 42px;
+    }
+    .hero-content p {
+        font-size: 15px;
+    }
+    .about-section,
+    .categories-section,
+    .featured-section {
+        padding: 60px 0;
+    }
+    .about-image {
+        height: 280px;
+    }
+    .section-heading {
+        margin-bottom: 30px;
+    }
+    .category-card {
+        min-height: 165px;
+        padding: 20px 10px;
+    }
+    .site-footer {
+        padding-top: 45px;
+    }
+
+    /* Book Cards */
+    .book-card > img {
+        height: 210px;
+        padding: 12px;
+    }
+    .book-card .card-body {
+        padding: 14px;
+    }
+    .book-card h3 {
+        font-size: 16px;
+        min-height: 45px;
+    }
+    .book-card .book-price {
+        font-size: 17px;
+    }
+
+    /* Books Page */
+    .catalog-header {
+        padding: 55px 0 45px;
+    }
+    .catalog-header h1 {
+        font-size: 32px;
+    }
+    .catalog-section {
+        padding: 35px 0 55px;
+    }
+
+    /* Book Details Page */
+    .details-section {
+        padding: 30px 0 50px;
+    }
+    .details-section .back-link {
+        margin-bottom: 20px;
+    }
+    .details-cover {
+        min-height: 320px;
+        padding: 25px;
+    }
+    .details-cover img {
+        max-width: 190px;
+        max-height: 270px;
+    }
+    .details-info {
+        padding: 10px 5px;
+    }
+    .details-info h1 {
+        font-size: 30px;
+    }
+    .details-info .book-price {
+        font-size: 25px;
+    }
+    .details-info .explore-btn {
+        width: 100%;
+    }
+
+    /* Cart Page */
+    .cart-section {
+        padding: 35px 0 55px;
+    }
+    .cart-items-box,
+    .order-summary {
+        padding: 20px;
+    }
+    .cart-item {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .cart-item img {
+        width: 85px;
+        height: 115px;
+    }
+    .cart-item-info h3 {
+        font-size: 18px;
+    }
+    .remove-btn {
+        margin-left: auto;
+    }
+
+    /* Checkout Page */
+    .checkout-section {
+        padding: 35px 0 55px;
+    }
+    .checkout-form-box,
+    .checkout-section .order-summary {
+        padding: 22px;
+    }
+
+    /* Admin Page */
+    .admin-header {
+        padding: 50px 0;
+    }
+    .admin-header h1 {
+        font-size: 32px;
+    }
+    .admin-section {
+        padding: 35px 0 55px;
+    }
+    .admin-form-box,
+    .admin-table-box {
+        padding: 20px;
+    }
+    .admin-table-heading h2,
+    .admin-form-box h2 {
+        font-size: 21px;
+    }
+    .about-section .row + .row img {
+    height: 280px;
+    }
+    .reading-section .card-img-top {
+        height: 210px;
+    }
+}
+
+/* ===== 18. Responsive Design - Small Mobile ===== */
+@media (max-width: 400px) {
+    .hero-content h1 {
+        font-size: 36px;
+    }
+    .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .book-card > img {
+        height: 175px;
+    }
+    .book-card .card-body {
+        padding: 11px;
+    }
+    .book-card h3 {
+        font-size: 14px;
+    }
+}
+
+

@@ -15,7 +15,7 @@ app.use(express.json());
 app.use("/api", routes);
 
 // Serve Frontend
-app.use(express.static(path.join(__dirname, "../frontend")));
+app.use(express.static(path.join(__dirname, "../public")));
 
 // Handle invalid routes
 app.use((req, res) => {
@@ -33,12 +33,17 @@ app.use((err, req, res, next) => {
     });
 });
 
-// Start Server
-app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
+// Start server only when running locally
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`Server running at http://localhost:${PORT}`);
 
-    // Automatically open browser on Windows
-    if (process.env.NODE_ENV !== "production") {
-        exec(`start "" "http://localhost:${PORT}"`);
-    }
-});
+        // Automatically open browser on Windows
+        if (process.env.NODE_ENV !== "production") {
+            exec(`start "" "http://localhost:${PORT}"`);
+        }
+    });
+}
+
+// Export Express application
+module.exports = app;
