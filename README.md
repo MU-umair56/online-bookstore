@@ -177,7 +177,7 @@ online-bookstore/
 ├── database/
 │   └── bookstore.sql
 │
-├── frontend/
+├── public/
 │   ├── index.html
 │   ├── books.html
 │   ├── details.html
