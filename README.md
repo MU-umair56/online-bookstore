@@ -115,7 +115,7 @@ Full CRUD operations are implemented for Books, Categories, and Orders.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/MU-umair56/online-bookstore.git
 ```
 
 ### Step 2: Navigate to the Project
@@ -216,9 +216,9 @@ During checkout, the backend retrieves actual book prices from the database and 
 - README documentation.
 - Vercel deployment.
 
-**GitHub Repository:** YOUR_GITHUB_REPOSITORY_URL
+**GitHub Repository:** [View Repository](https://github.com/MU-umair56/online-bookstore)
 
-**Live Application:** Pending deployment.
+**Live Application:** [Leaf & Lore – Online Bookstore](https://online-bookstore-woad-ten.vercel.app)
 
 ## 10. Project Purpose
 
